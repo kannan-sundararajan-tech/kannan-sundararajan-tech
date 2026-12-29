@@ -15,7 +15,7 @@ I believe technology leaders should stay close to the craft. This profile is whe
 
 ## Code
 
-- [agentic-ai-by-example](https://github.com/kannan-sundararajan-tech/agentic-ai-by-example): agentic AI by example
+- [agentic-ai-by-example](https://github.com/kannan-sundararajan-tech/agentic-ai-by-example): runnable Python examples of agentic AI, building from a single model call toward tools, multi-agent orchestration, evaluation, cost control and human approval
 
 ## More
 
