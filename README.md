@@ -1,3 +1,5 @@
+<img src="assets/seattle-skyline.jpg" alt="Seattle skyline over Elliott Bay at dusk" width="100%">
+
 # Kannan Sundararajan
 
 Technology and engineering executive and hands-on builder with 33+ years in software, spanning Microsoft, fintech and banking.
