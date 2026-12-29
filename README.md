@@ -1,16 +1,20 @@
-## Hi there 👋
+# Kannan Sundararajan
 
-<!--
-**kannan-sundararajan-tech/kannan-sundararajan-tech** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Technology and engineering executive and hands-on builder in the Seattle area, with more than 33 years in software. I lead engineering organizations through platform transformations, first cloud and now AI, and specialize in agentic AI platforms that are safe to run in production.
 
-Here are some ideas to get you started:
+## Focus
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Agentic AI platforms: agent architecture, orchestration, and the Model Context Protocol (MCP)
+- Identity and authorization for agents
+- API platforms and distributed systems
+- Cloud transformation on Azure and AWS
+
+## Code
+
+- [agentic-ai-by-example](https://github.com/kannan-sundararajan-tech/agentic-ai-by-example): agentic AI by example
+
+## More
+
+- Profile: [kannan.sundararajan.tech](https://kannan.sundararajan.tech)
+- Three theses on technology leadership in the AI era: [kannan.sundararajan.tech/thesis](https://kannan.sundararajan.tech/thesis)
+- LinkedIn: [linkedin.com/in/kannans](https://www.linkedin.com/in/kannans)
